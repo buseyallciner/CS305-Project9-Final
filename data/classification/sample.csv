@@ -1,0 +1,31 @@
+﻿classification_id,commit,sample_id,repository,language,path,feature,line,end_line,source,target_line,target_source
+M7-01,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00002208,llvm,C++,llvm/lib/Target/X86/X86ISelLowering.cpp,cpp_fallthrough_attribute,61644,61644,[[fallthrough]];,,
+M7-02,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00002416,llvm,C++,llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp,goto,2677,2677,goto decline_post_inc;,,
+M7-03,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00000526,llvm,C++,llvm/lib/IR/DebugInfoMetadata.cpp,cpp_fallthrough_attribute,1981,1981,[[fallthrough]];,,
+M7-04,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00000003,llvm,C++,llvm/include/llvm/Analysis/TargetTransformInfoImpl.h,cpp_fallthrough_attribute,634,634,[[fallthrough]];,,
+M7-05,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00000945,llvm,C++,llvm/lib/Target/AMDGPU/GCNHazardRecognizer.cpp,cpp_fallthrough_attribute,2218,2218,[[fallthrough]];,,
+M7-06,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00000063,llvm,C++,llvm/lib/Analysis/InstructionSimplify.cpp,cpp_fallthrough_attribute,6635,6635,[[fallthrough]];,,
+M7-07,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00001905,llvm,C++,llvm/lib/Target/WebAssembly/WebAssemblyFastISel.cpp,goto,303,303,goto unsupported_gep;,,
+M7-08,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00001286,llvm,C++,llvm/lib/Target/Hexagon/HexagonConstPropagation.cpp,goto,2319,2319,goto Undetermined;,,
+M7-09,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00001306,llvm,C++,llvm/lib/Target/Hexagon/HexagonLoopIdiomRecognition.cpp,goto,2116,2116,goto CleanupAndExit;,,
+M7-10,3623fe661ae35c6c80ac221f14d85be76aa870f1,llvm-00000452,llvm,C++,llvm/lib/Demangle/MicrosoftDemangle.cpp,goto,1384,1384,goto StringLiteralError;,,
+M7-11,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00000225,runtime,C#,src/libraries/System.Data.OleDb/src/OleDb_Util.cs,goto_default,47,47,goto default;,,
+M7-12,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00003317,runtime,C#,src/libraries/System.Text.Json/src/System/Text/Json/ValueQueue.cs,goto_default,37,37,goto default;,,
+M7-13,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00002821,runtime,C#,src/libraries/System.Private.Xml/src/System/Xml/Schema/DtdParserAsync.cs,goto_default,2245,2245,goto default;,,
+M7-14,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00000727,runtime,C#,src/libraries/System.Numerics.Tensors/src/System/Numerics/Tensors/netcore/Common/TensorPrimitives.ITernaryOperator.cs,goto_case,3619,3619,goto case 0;,,
+M7-15,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00000528,runtime,C#,src/libraries/System.Numerics.Tensors/src/System/Numerics/Tensors/netcore/Common/TensorPrimitives.IBinaryOperator.cs,goto_case,2133,2133,goto case 7;,,
+M7-16,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00000207,runtime,C#,src/libraries/System.Data.OleDb/src/ColumnBinding.cs,goto_default,393,393,goto default;,,
+M7-17,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00002252,runtime,C#,src/libraries/System.Private.Uri/src/System/IPv6AddressHelper.cs,goto_case,195,195,goto case ']';,,
+M7-18,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00002250,runtime,C#,src/libraries/System.Private.DataContractSerialization/src/System/Xml/XmlDictionaryReader.cs,goto_default,427,427,goto default;,,
+M7-19,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00003060,runtime,C#,src/libraries/System.Runtime.Numerics/src/System/Number.BigInteger.cs,goto,201,201,goto FailExit;,,
+M7-20,60629d14374c56f1cb51819049ad1fa529307f8d,runtime-00002228,runtime,C#,src/libraries/System.Private.CoreLib/src/System/Text/Unicode/Utf8Utility.Validation.cs,goto,699,699,goto Error;,,
+M7-21,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000023,tomcat,Java,java/org/apache/tomcat/websocket/server/WsHttpUpgradeHandler.java,implicit_fallthrough_candidate,176,176,case ERROR:,183,case DISCONNECT:
+M7-22,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000006,tomcat,Java,java/org/apache/jasper/compiler/JspReader.java,labelled_continue,435,435,continue skip;,,
+M7-23,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000005,tomcat,Java,java/org/apache/coyote/http2/Http2UpgradeHandler.java,implicit_fallthrough_candidate,365,365,case INFO_THEN_DEBUG:,368,case INFO:
+M7-24,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000003,tomcat,Java,java/org/apache/coyote/http11/Http11Processor.java,implicit_fallthrough_candidate,301,301,case INFO_THEN_DEBUG:,304,case INFO:
+M7-25,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000017,tomcat,Java,java/org/apache/tomcat/util/net/SecureNioChannel.java,implicit_fallthrough_candidate,277,277,case COMPLETE:,282,case NOT_PRESENT:
+M7-26,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000015,tomcat,Java,java/org/apache/tomcat/util/net/SecureNio2Channel.java,implicit_fallthrough_candidate,409,409,case COMPLETE:,414,case NOT_PRESENT:
+M7-27,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000012,tomcat,Java,java/org/apache/tomcat/util/http/parser/Cookie.java,implicit_fallthrough_candidate,271,271,case INFO_THEN_DEBUG:,274,case INFO:
+M7-28,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000004,tomcat,Java,java/org/apache/coyote/http11/Http11Processor.java,implicit_fallthrough_candidate,1404,1404,case ERROR:,1411,default:
+M7-29,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000010,tomcat,Java,java/org/apache/tomcat/util/buf/MessageBytes.java,implicit_fallthrough_candidate,314,314,case T_BYTES:,317,case T_STR:
+M7-30,56e547d387ab49f688c93fe9ca082b1b5d94deed,tomcat-00000016,tomcat,Java,java/org/apache/tomcat/util/net/SecureNioChannel.java,implicit_fallthrough_candidate,186,186,case NEED_WRAP:,212,case NEED_UNWRAP:

@@ -1,0 +1,33 @@
+$ python3 -m py_compile probes/python/goto_test.py
+  File "probes/python/goto_test.py", line 2
+    goto finish
+         ^
+SyntaxError: invalid syntax
+
+[exit 1]
+$ python3 -m py_compile probes/python/match_syntax_test.py
+  File "probes/python/match_syntax_test.py", line 3
+    match number:
+          ^
+SyntaxError: invalid syntax
+
+[exit 1]
+$ python3 -m py_compile probes/python/if_elif_test.py
+[exit 0]
+$ python3 probes/python/if_elif_test.py
+Case 1
+[exit 0]
+$ python3 -m py_compile probes/python/labelled_break_test.py
+  File "probes/python/labelled_break_test.py", line 3
+    break outer
+          ^
+SyntaxError: invalid syntax
+
+[exit 1]
+$ python3 -m py_compile probes/python/labelled_continue_test.py
+  File "probes/python/labelled_continue_test.py", line 3
+    continue outer
+             ^
+SyntaxError: invalid syntax
+
+[exit 1]

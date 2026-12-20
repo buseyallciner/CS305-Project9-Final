@@ -1,0 +1,35 @@
+$ node --check probes/javascript/goto_test.js
+/Users/buse/Desktop/CS305-Project9/probes/javascript/goto_test.js:2
+goto finish;
+     ^^^^^^
+
+SyntaxError: Unexpected identifier 'finish'
+    at wrapSafe (node:internal/modules/cjs/loader:1804:18)
+    at checkSyntax (node:internal/main/check_syntax:76:3)
+
+Node.js v24.19.0
+[exit 1]
+$ node --check probes/javascript/fallthrough_test.js
+[exit 0]
+$ node probes/javascript/fallthrough_test.js
+Case 1
+Case 2
+[exit 0]
+$ node --check probes/javascript/switch_break_test.js
+[exit 0]
+$ node probes/javascript/switch_break_test.js
+Case 1
+[exit 0]
+$ node --check probes/javascript/labelled_break_test.js
+[exit 0]
+$ node probes/javascript/labelled_break_test.js
+0,0
+Done
+[exit 0]
+$ node --check probes/javascript/labelled_continue_test.js
+[exit 0]
+$ node probes/javascript/labelled_continue_test.js
+0,0
+1,0
+Done
+[exit 0]

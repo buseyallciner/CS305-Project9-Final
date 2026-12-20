@@ -1,0 +1,8 @@
+﻿repository,feature,population,sampled,confirmed,rejected,uncertain,pending,decided,precision,status
+llvm,goto,136,20,20,0,0,0,20,1.000000,complete
+llvm,implicit_fallthrough_candidate,1603,20,0,20,0,0,20,0.000000,complete
+llvm,cpp_fallthrough_attribute,730,20,20,0,0,0,20,1.000000,complete
+llvm,goto_case,0,0,0,0,0,0,0,,no_sample
+llvm,goto_default,0,0,0,0,0,0,0,,no_sample
+llvm,labelled_break,0,0,0,0,0,0,0,,no_sample
+llvm,labelled_continue,0,0,0,0,0,0,0,,no_sample

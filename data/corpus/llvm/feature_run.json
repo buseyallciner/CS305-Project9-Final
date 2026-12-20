@@ -1,0 +1,19 @@
+{
+  "repository": "llvm",
+  "language": "C++",
+  "commit": "3623fe661ae35c6c80ac221f14d85be76aa870f1",
+  "manifest": "files.txt",
+  "manifest_sha256": "bbd667fd984e6ad062fd6d747242e24f5ec8c5e0eaaac59e495804b3fabf3d4f",
+  "files_processed": 5826,
+  "python_version": "3.14.4",
+  "counter_sha256": "d87ae15ceba570bd6f256e99f985d4ebb888c44fc321a076af939db0f038cf63",
+  "feature_counts": {
+    "goto": 136,
+    "implicit_fallthrough_candidate": 1603,
+    "cpp_fallthrough_attribute": 730,
+    "goto_case": 0,
+    "goto_default": 0,
+    "labelled_break": 0,
+    "labelled_continue": 0
+  }
+}

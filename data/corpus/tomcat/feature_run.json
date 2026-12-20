@@ -1,0 +1,19 @@
+{
+  "repository": "tomcat",
+  "language": "Java",
+  "commit": "56e547d387ab49f688c93fe9ca082b1b5d94deed",
+  "manifest": "files.txt",
+  "manifest_sha256": "533174f81f07effcdec053601ac03f883435f90cd3c84cf35230e570fe5710ff",
+  "files_processed": 1652,
+  "python_version": "3.14.4",
+  "counter_sha256": "d87ae15ceba570bd6f256e99f985d4ebb888c44fc321a076af939db0f038cf63",
+  "feature_counts": {
+    "goto": 0,
+    "implicit_fallthrough_candidate": 17,
+    "cpp_fallthrough_attribute": 0,
+    "goto_case": 0,
+    "goto_default": 0,
+    "labelled_break": 1,
+    "labelled_continue": 5
+  }
+}

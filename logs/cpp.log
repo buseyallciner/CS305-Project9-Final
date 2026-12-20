@@ -1,0 +1,44 @@
+$ g++ -std=c++17 -pedantic-errors -Wimplicit-fallthrough probes/cpp/goto_test.cpp -o /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/goto
+[exit 0]
+$ /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/goto
+Start
+End
+[exit 0]
+$ g++ -std=c++17 -pedantic-errors -Wimplicit-fallthrough probes/cpp/fallthrough_test.cpp -o /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/fallthrough
+probes/cpp/fallthrough_test.cpp:12:9: warning: unannotated fall-through between switch labels [-Wimplicit-fallthrough]
+   12 |         case 2:
+      |         ^
+probes/cpp/fallthrough_test.cpp:12:9: note: insert '[[fallthrough]];' to silence this warning
+   12 |         case 2:
+      |         ^
+      |         [[fallthrough]]; 
+probes/cpp/fallthrough_test.cpp:12:9: note: insert 'break;' to avoid fall-through
+   12 |         case 2:
+      |         ^
+      |         break; 
+1 warning generated.
+[exit 0]
+$ /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/fallthrough
+Case 1
+Case 2
+[exit 0]
+$ g++ -std=c++17 -pedantic-errors -Wimplicit-fallthrough probes/cpp/explicit_fallthrough_test.cpp -o /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/explicit_fallthrough
+[exit 0]
+$ /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/explicit_fallthrough
+Case 1
+Case 2
+[exit 0]
+$ g++ -std=c++17 -pedantic-errors -Wimplicit-fallthrough probes/cpp/labelled_break_test.cpp -o /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/labelled_break
+probes/cpp/labelled_break_test.cpp:9:18: error: expected ';' after break statement
+    9 |             break outer;
+      |                  ^
+      |                  ;
+1 error generated.
+[exit 1]
+$ g++ -std=c++17 -pedantic-errors -Wimplicit-fallthrough probes/cpp/labelled_continue_test.cpp -o /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/labelled_continue
+probes/cpp/labelled_continue_test.cpp:9:21: error: expected ';' after continue statement
+    9 |             continue outer;
+      |                     ^
+      |                     ;
+1 error generated.
+[exit 1]

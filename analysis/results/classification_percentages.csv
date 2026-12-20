@@ -1,0 +1,17 @@
+﻿repository,category,count,classified_sample_size,percentage
+llvm,Error handling and cleanup,2,10,20.00
+runtime,Error handling and cleanup,5,10,50.00
+tomcat,Error handling and cleanup,2,10,20.00
+all,Error handling and cleanup,9,30,30.00
+llvm,Breaking out of nested loops,1,10,10.00
+runtime,Breaking out of nested loops,0,10,0.00
+tomcat,Breaking out of nested loops,0,10,0.00
+all,Breaking out of nested loops,1,30,3.33
+llvm,State machines,0,10,0.00
+runtime,State machines,2,10,20.00
+tomcat,State machines,1,10,10.00
+all,State machines,3,30,10.00
+llvm,Other,7,10,70.00
+runtime,Other,3,10,30.00
+tomcat,Other,7,10,70.00
+all,Other,17,30,56.67

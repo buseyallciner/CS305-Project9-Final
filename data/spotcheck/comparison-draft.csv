@@ -1,0 +1,5 @@
+﻿repository,path,feature,line,detector_target_line,source_review_target_line,decision,notes
+llvm,llvm/lib/Target/Sparc/MCTargetDesc/SparcInstPrinter.cpp,implicit_fallthrough_candidate,65,88,,false_positive,Inner switch returns on every path; line 88 is not reached.
+runtime,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,goto_case,129,,131,matched,ENOENT jumps to ENOTDIR when the earlier return is not taken.
+runtime,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,goto_default,165,,167,matched,EEXIST jumps to default when path is empty or null.
+tomcat,java/org/apache/tomcat/websocket/server/WsFrameServer.java,implicit_fallthrough_candidate,159,169,,false_positive,Continue restarts the loop; other paths return or throw.

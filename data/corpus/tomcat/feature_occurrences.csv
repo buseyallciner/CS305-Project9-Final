@@ -1,0 +1,24 @@
+﻿repository,language,path,feature,line,end_line,source,target_line,target_source
+tomcat,Java,java/org/apache/catalina/valves/AbstractAccessLogValve.java,implicit_fallthrough_candidate,1769,1769,case 'T':,1782,default:
+tomcat,Java,java/org/apache/coyote/AbstractProcessor.java,implicit_fallthrough_candidate,329,329,case INFO_THEN_DEBUG:,332,case INFO:
+tomcat,Java,java/org/apache/coyote/http11/Http11Processor.java,implicit_fallthrough_candidate,301,301,case INFO_THEN_DEBUG:,304,case INFO:
+tomcat,Java,java/org/apache/coyote/http11/Http11Processor.java,implicit_fallthrough_candidate,1404,1404,case ERROR:,1411,default:
+tomcat,Java,java/org/apache/coyote/http2/Http2UpgradeHandler.java,implicit_fallthrough_candidate,365,365,case INFO_THEN_DEBUG:,368,case INFO:
+tomcat,Java,java/org/apache/jasper/compiler/JspReader.java,labelled_continue,435,435,continue skip;,,
+tomcat,Java,java/org/apache/jasper/compiler/JspReader.java,labelled_continue,477,477,continue skip;,,
+tomcat,Java,java/org/apache/tomcat/util/buf/AbstractChunk.java,labelled_continue,182,182,continue mainLoop;,,
+tomcat,Java,java/org/apache/tomcat/util/buf/MessageBytes.java,implicit_fallthrough_candidate,308,308,case T_NULL:,311,case T_CHARS:
+tomcat,Java,java/org/apache/tomcat/util/buf/MessageBytes.java,implicit_fallthrough_candidate,314,314,case T_BYTES:,317,case T_STR:
+tomcat,Java,java/org/apache/tomcat/util/file/Matcher.java,labelled_continue,202,202,continue strLoop;,,
+tomcat,Java,java/org/apache/tomcat/util/http/parser/Cookie.java,implicit_fallthrough_candidate,271,271,case INFO_THEN_DEBUG:,274,case INFO:
+tomcat,Java,java/org/apache/tomcat/util/net/SecureNio2Channel.java,implicit_fallthrough_candidate,257,257,case FINISHED:,289,case NEED_WRAP:
+tomcat,Java,java/org/apache/tomcat/util/net/SecureNio2Channel.java,implicit_fallthrough_candidate,289,289,case NEED_WRAP:,329,case NEED_UNWRAP:
+tomcat,Java,java/org/apache/tomcat/util/net/SecureNio2Channel.java,implicit_fallthrough_candidate,409,409,case COMPLETE:,414,case NOT_PRESENT:
+tomcat,Java,java/org/apache/tomcat/util/net/SecureNioChannel.java,implicit_fallthrough_candidate,186,186,case NEED_WRAP:,212,case NEED_UNWRAP:
+tomcat,Java,java/org/apache/tomcat/util/net/SecureNioChannel.java,implicit_fallthrough_candidate,277,277,case COMPLETE:,282,case NOT_PRESENT:
+tomcat,Java,java/org/apache/tomcat/util/net/openssl/panama/OpenSSLContext.java,implicit_fallthrough_candidate,839,839,case SSL_kDHE:,850,case SSL_kKRB5:
+tomcat,Java,java/org/apache/tomcat/util/net/openssl/panama/OpenSSLContext.java,implicit_fallthrough_candidate,856,856,case SSL_kECDHE:,867,default:
+tomcat,Java,java/org/apache/tomcat/util/threads/ThreadPoolExecutor.java,labelled_break,900,900,break retry;,,
+tomcat,Java,java/org/apache/tomcat/util/threads/ThreadPoolExecutor.java,labelled_continue,905,905,continue retry;,,
+tomcat,Java,java/org/apache/tomcat/websocket/server/WsFrameServer.java,implicit_fallthrough_candidate,159,159,case WAITING:,169,case SUSPENDING_WAIT:
+tomcat,Java,java/org/apache/tomcat/websocket/server/WsHttpUpgradeHandler.java,implicit_fallthrough_candidate,176,176,case ERROR:,183,case DISCONNECT:

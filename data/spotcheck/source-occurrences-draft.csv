@@ -1,0 +1,3 @@
+﻿repository,path,feature,line,end_line,target_line,reviewer,notes
+runtime,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,goto_case,129,129,131,Preliminary diagnostic draft; independent review pending,ENOENT jumps to ENOTDIR when the earlier return is not taken.
+runtime,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,goto_default,165,165,167,Preliminary diagnostic draft; independent review pending,EEXIST jumps to default when path is empty or null.

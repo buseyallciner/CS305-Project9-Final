@@ -1,0 +1,76 @@
+$ g++ --version
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+Target: arm64-apple-darwin25.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+[exit 0]
+$ javac -version
+javac 17.0.21.1
+[exit 0]
+$ java -version
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+[exit 0]
+$ node --version
+v24.19.0
+[exit 0]
+$ dotnet --info
+.NET SDK:
+ Version:           11.0.100
+ Commit:            297acf930f
+ Workload version:  11.0.100-manifests.08e30c08
+ MSBuild version:   18.12.2-1.26529.118+297acf930
+
+Runtime Environment:
+ OS Name:     Mac OS X
+ OS Version:  26.6
+ OS Platform: Darwin
+ RID:         osx-arm64
+ Base Path:   /usr/local/share/dotnet/sdk/11.0.100
+
+.NET workloads installed:
+Görüntülenecek yüklü iş yükü yok.
+Yeni bildirimler yüklenirken workload sets kullanacak şekilde yapılandırılmıştır.
+İş yükü kümesi yüklenmemiştir. Bir iş yükü seti yüklemek için “dotnet workload restore” komutunu çalıştırın.
+
+Host:
+  Version:      11.0.0
+  Architecture: arm64
+  Commit:       297acf930f
+
+.NET SDKs installed:
+  11.0.100 [/usr/local/share/dotnet/sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 11.0.0 [/usr/local/share/dotnet/shared/Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 11.0.0 [/usr/local/share/dotnet/shared/Microsoft.NETCore.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  DOTNET_CLI_HOME                          [/var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/dotnet-home]
+  DOTNET_CLI_TELEMETRY_OPTOUT              [1]
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+[exit 0]
+$ python3 --version
+Python 3.9.6
+[exit 0]
+$ dotnet --version
+11.0.100
+[exit 0]
+$ dotnet --list-sdks
+11.0.100 [/usr/local/share/dotnet/sdk]
+[exit 0]
+$ dotnet /usr/local/share/dotnet/sdk/11.0.100/Roslyn/bincore/csc.dll -version
+5.12.0-1.26529.118 (297acf930fb0f5c07fd4e51d78e521b4ad2e5d1f)
+[exit 0]

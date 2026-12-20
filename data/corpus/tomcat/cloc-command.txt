@@ -1,0 +1,2 @@
+cd /home/eren/CS305-Project9-main/repositories/tomcat
+cloc --config=/home/eren/CS305-Project9-main/data/corpus/tomcat/cloc-options.txt --list-file=/home/eren/CS305-Project9-main/data/corpus/tomcat/files.txt --skip-uniqueness --by-file --json --timeout=0 --ignored=/home/eren/CS305-Project9-main/data/corpus/tomcat/cloc-ignored.json --force-lang=Java,java

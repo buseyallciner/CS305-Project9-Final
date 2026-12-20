@@ -1,0 +1,22 @@
+﻿repository,feature,feature_label,raw_detections,code_loc,detections_per_1000_code_loc
+llvm,goto,Plain goto,136,2151431,0.063214
+llvm,implicit_fallthrough_candidate,Implicit fall-through candidate,1603,2151431,0.745085
+llvm,cpp_fallthrough_attribute,C++ fall-through attribute,730,2151431,0.339309
+llvm,goto_case,Goto case,0,2151431,0.000000
+llvm,goto_default,Goto default,0,2151431,0.000000
+llvm,labelled_break,Labelled break,0,2151431,0.000000
+llvm,labelled_continue,Labelled continue,0,2151431,0.000000
+runtime,goto,Plain goto,2333,1760209,1.325411
+runtime,implicit_fallthrough_candidate,Implicit fall-through candidate,0,1760209,0.000000
+runtime,cpp_fallthrough_attribute,C++ fall-through attribute,0,1760209,0.000000
+runtime,goto_case,Goto case,908,1760209,0.515848
+runtime,goto_default,Goto default,115,1760209,0.065333
+runtime,labelled_break,Labelled break,0,1760209,0.000000
+runtime,labelled_continue,Labelled continue,0,1760209,0.000000
+tomcat,goto,Plain goto,0,235361,0.000000
+tomcat,implicit_fallthrough_candidate,Implicit fall-through candidate,17,235361,0.072229
+tomcat,cpp_fallthrough_attribute,C++ fall-through attribute,0,235361,0.000000
+tomcat,goto_case,Goto case,0,235361,0.000000
+tomcat,goto_default,Goto default,0,235361,0.000000
+tomcat,labelled_break,Labelled break,1,235361,0.004249
+tomcat,labelled_continue,Labelled continue,5,235361,0.021244

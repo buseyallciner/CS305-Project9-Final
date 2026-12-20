@@ -1,0 +1,25 @@
+$ dotnet /usr/local/share/dotnet/sdk/11.0.100/Roslyn/bincore/csc.dll -nologo -langversion:14.0 -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Runtime.dll -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Console.dll -out:/var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_goto.dll probes/csharp/goto_test.cs
+probes/csharp/goto_test.cs(5,1): warning CS0162: Ulaşılamayan kod algılandı
+[exit 0]
+$ dotnet exec --runtimeconfig /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/Probe.runtimeconfig.json /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_goto.dll
+Start
+End
+[exit 0]
+$ dotnet /usr/local/share/dotnet/sdk/11.0.100/Roslyn/bincore/csc.dll -nologo -langversion:14.0 -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Runtime.dll -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Console.dll -out:/var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_fallthrough.dll probes/csharp/fallthrough_test.cs
+probes/csharp/fallthrough_test.cs(6,5): error CS0163: Denetim bir olay etiketinden ('case 1:') diğerine düşemez
+[exit 1]
+$ dotnet /usr/local/share/dotnet/sdk/11.0.100/Roslyn/bincore/csc.dll -nologo -langversion:14.0 -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Runtime.dll -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Console.dll -out:/var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_explicit_fallthrough.dll probes/csharp/explicit_fallthrough_test.cs
+[exit 0]
+$ dotnet exec --runtimeconfig /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/Probe.runtimeconfig.json /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_explicit_fallthrough.dll
+Case 1
+Case 2
+Default
+[exit 0]
+$ dotnet /usr/local/share/dotnet/sdk/11.0.100/Roslyn/bincore/csc.dll -nologo -langversion:14.0 -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Runtime.dll -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Console.dll -out:/var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_labelled_break.dll probes/csharp/labelled_break_test.cs
+probes/csharp/labelled_break_test.cs(7,15): error CS9327: 'etiketli kesme ve devam etme' özelliği C# 14.0 sürümünde kullanılamıyor. Lütfen 15.0 veya daha yüksek dil sürümünü kullanın.
+probes/csharp/labelled_break_test.cs(5,28): warning CS0162: Ulaşılamayan kod algılandı
+[exit 1]
+$ dotnet /usr/local/share/dotnet/sdk/11.0.100/Roslyn/bincore/csc.dll -nologo -langversion:14.0 -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Runtime.dll -r:/usr/local/share/dotnet/packs/Microsoft.NETCore.App.Ref/11.0.0/ref/net11.0/System.Console.dll -out:/var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b/csharp_labelled_continue.dll probes/csharp/labelled_continue_test.cs
+probes/csharp/labelled_continue_test.cs(7,18): error CS9327: 'etiketli kesme ve devam etme' özelliği C# 14.0 sürümünde kullanılamıyor. Lütfen 15.0 veya daha yüksek dil sürümünü kullanın.
+probes/csharp/labelled_continue_test.cs(5,28): warning CS0162: Ulaşılamayan kod algılandı
+[exit 1]

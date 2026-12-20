@@ -1,0 +1,65 @@
+{
+  "seed": 7305,
+  "per_repository": 10,
+  "sample_size": 30,
+  "sample_sha256": "adc6dc3fef8b2c4a26cc91b13a152830fecc548bcbe1aec24053c4f74a0860e9",
+  "repositories": {
+    "llvm": {
+      "commit": "3623fe661ae35c6c80ac221f14d85be76aa870f1",
+      "manifest_sha256": "bbd667fd984e6ad062fd6d747242e24f5ec8c5e0eaaac59e495804b3fabf3d4f",
+      "occurrences_sha256": "5c71bbdb43f2800a207e51c5b5d726a21fc361179a47a42dcd3d10bcc2c891ea",
+      "m6_sample_sha256": "a0093be1c88c425f2562302eec6a716ca317fb09775084bc723f598fccab04f0",
+      "m6_review_sha256": "7d003f95080ee3162de259aa13b00a7c4b528084720394a24210e4a71a3bb293",
+      "m6_counter_sha256": "d87ae15ceba570bd6f256e99f985d4ebb888c44fc321a076af939db0f038cf63",
+      "confirmed_rows": 40,
+      "eligible_unique_rows": 40,
+      "eligible_by_feature": {
+        "cpp_fallthrough_attribute": 20,
+        "goto": 20
+      },
+      "selected_by_feature": {
+        "cpp_fallthrough_attribute": 5,
+        "goto": 5
+      }
+    },
+    "runtime": {
+      "commit": "60629d14374c56f1cb51819049ad1fa529307f8d",
+      "manifest_sha256": "1fa25e005e4017ef52fa641b078a6d272233845b9db2efb6a4fee8304a410707",
+      "occurrences_sha256": "8d2432d50b830d72ac2f10fa7b1dfd8d900cdc6791f63e9c3b663f74f9d86de1",
+      "m6_sample_sha256": "57c8bf87bbb38bf44c19f605f34dda5d628cb44858976aae5dcd50e9b1eac253",
+      "m6_review_sha256": "e3e11f3a706badf207faec6c0d6ad7616afd87679046bf01385ebf54595e1c7b",
+      "m6_counter_sha256": "d87ae15ceba570bd6f256e99f985d4ebb888c44fc321a076af939db0f038cf63",
+      "confirmed_rows": 60,
+      "eligible_unique_rows": 60,
+      "eligible_by_feature": {
+        "goto": 20,
+        "goto_case": 20,
+        "goto_default": 20
+      },
+      "selected_by_feature": {
+        "goto": 2,
+        "goto_case": 3,
+        "goto_default": 5
+      }
+    },
+    "tomcat": {
+      "commit": "56e547d387ab49f688c93fe9ca082b1b5d94deed",
+      "manifest_sha256": "533174f81f07effcdec053601ac03f883435f90cd3c84cf35230e570fe5710ff",
+      "occurrences_sha256": "0a071be5110a5fd2284e85aeb759a1efb8a917758736b816a677bd0e23f92c01",
+      "m6_sample_sha256": "bd1173a10afef07d5165396a4952eab96db24c279b58b5360a87a51e7ec1a8f3",
+      "m6_review_sha256": "bd9a3a001169a73efe4bf5728fc6a63e1b7668f5f9352b3f947e82f868a564a1",
+      "m6_counter_sha256": "d87ae15ceba570bd6f256e99f985d4ebb888c44fc321a076af939db0f038cf63",
+      "confirmed_rows": 18,
+      "eligible_unique_rows": 18,
+      "eligible_by_feature": {
+        "implicit_fallthrough_candidate": 12,
+        "labelled_break": 1,
+        "labelled_continue": 5
+      },
+      "selected_by_feature": {
+        "implicit_fallthrough_candidate": 9,
+        "labelled_continue": 1
+      }
+    }
+  }
+}

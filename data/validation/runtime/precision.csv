@@ -1,0 +1,8 @@
+﻿repository,feature,population,sampled,confirmed,rejected,uncertain,pending,decided,precision,status
+runtime,goto,2333,20,20,0,0,0,20,1.000000,complete
+runtime,implicit_fallthrough_candidate,0,0,0,0,0,0,0,,no_sample
+runtime,cpp_fallthrough_attribute,0,0,0,0,0,0,0,,no_sample
+runtime,goto_case,908,20,20,0,0,0,20,1.000000,complete
+runtime,goto_default,115,20,20,0,0,0,20,1.000000,complete
+runtime,labelled_break,0,0,0,0,0,0,0,,no_sample
+runtime,labelled_continue,0,0,0,0,0,0,0,,no_sample

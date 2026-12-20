@@ -1,0 +1,33 @@
+$ javac --release 17 -d /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b probes/java/GotoTest.java
+probes/java/GotoTest.java:6: error: illegal start of expression
+        goto finish;
+        ^
+probes/java/GotoTest.java:6: error: not a statement
+        goto finish;
+             ^
+2 errors
+[exit 1]
+$ javac --release 17 -d /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b probes/java/FallthroughTest.java
+[exit 0]
+$ java -cp /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b FallthroughTest
+Case 1
+Case 2
+[exit 0]
+$ javac --release 17 -d /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b probes/java/ArrowSwitchTest.java
+[exit 0]
+$ java -cp /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b ArrowSwitchTest
+Case 1
+[exit 0]
+$ javac --release 17 -d /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b probes/java/LabelledBreakTest.java
+[exit 0]
+$ java -cp /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b LabelledBreakTest
+0,0
+Done
+[exit 0]
+$ javac --release 17 -d /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b probes/java/LabelledContinueTest.java
+[exit 0]
+$ java -cp /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-ru5hky1b LabelledContinueTest
+0,0
+1,0
+Done
+[exit 0]

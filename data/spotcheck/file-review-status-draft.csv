@@ -1,0 +1,7 @@
+﻿repository,path,reviewer,review_complete,notes
+llvm,llvm/include/llvm/DebugInfo/CodeView/CVTypeVisitor.h,Preliminary diagnostic draft; independent review pending,draft,Only declarations; no in-scope transfers.
+llvm,llvm/lib/Target/Sparc/MCTargetDesc/SparcInstPrinter.cpp,Preliminary diagnostic draft; independent review pending,draft,Inner switch returns on all paths. Stacked labels are excluded.
+runtime,src/libraries/System.Collections.Immutable/src/System/Collections/Frozen/SmallFrozenDictionary.AlternateLookup.cs,Preliminary diagnostic draft; independent review pending,draft,No in-scope transfers.
+runtime,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,Preliminary diagnostic draft; independent review pending,draft,Two explicit jumps at lines 129 and 165.
+tomcat,java/org/apache/tomcat/util/net/SSLContext.java,Preliminary diagnostic draft; independent review pending,draft,Interface declarations only.
+tomcat,java/org/apache/tomcat/websocket/server/WsFrameServer.java,Preliminary diagnostic draft; independent review pending,draft,"Switch paths continue, return or throw; no implicit fall-through."

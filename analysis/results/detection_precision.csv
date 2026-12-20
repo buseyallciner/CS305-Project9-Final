@@ -1,0 +1,22 @@
+﻿repository,feature,population,sampled,confirmed,rejected,uncertain,pending,decided,precision,review_record,decision_coverage
+llvm,goto,136,20,20,0,0,0,20,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+llvm,implicit_fallthrough_candidate,1603,20,0,20,0,0,20,0.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+llvm,cpp_fallthrough_attribute,730,20,20,0,0,0,20,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+llvm,goto_case,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+llvm,goto_default,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+llvm,labelled_break,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+llvm,labelled_continue,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+runtime,goto,2333,20,20,0,0,0,20,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+runtime,implicit_fallthrough_candidate,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+runtime,cpp_fallthrough_attribute,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+runtime,goto_case,908,20,20,0,0,0,20,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+runtime,goto_default,115,20,20,0,0,0,20,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+runtime,labelled_break,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+runtime,labelled_continue,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+tomcat,goto,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+tomcat,implicit_fallthrough_candidate,17,17,12,5,0,0,17,0.705882,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+tomcat,cpp_fallthrough_attribute,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+tomcat,goto_case,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+tomcat,goto_default,0,0,0,0,0,0,0,,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,No sample
+tomcat,labelled_break,1,1,1,0,0,0,1,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided
+tomcat,labelled_continue,5,5,5,0,0,0,5,1.000000,Published repository review at 74db00a7d8bd2611cb59a2731e84ade48983eaba,All sample rows decided

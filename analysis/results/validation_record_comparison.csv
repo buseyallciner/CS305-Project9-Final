@@ -1,0 +1,4 @@
+﻿repository,local_blank_rows,handoff_draft_rows,github_decided_rows,github_confirmed,github_rejected,github_uncertain,github_pending,decision_differences_vs_draft,github_verification_status,github_commit
+llvm,60,60,60,40,20,0,0,0,Eren Kaman reviewed and approved prior draft,74db00a7d8bd2611cb59a2731e84ade48983eaba
+runtime,60,60,60,60,0,0,0,0,Eren Kaman reviewed and approved prior draft,74db00a7d8bd2611cb59a2731e84ade48983eaba
+tomcat,23,23,23,18,5,0,0,0,Eren Kaman reviewed and approved prior draft,74db00a7d8bd2611cb59a2731e84ade48983eaba

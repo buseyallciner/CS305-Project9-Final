@@ -1,0 +1,5 @@
+﻿repository,language,path,feature,line,end_line,source,target_line,target_source
+llvm,C++,llvm/lib/Target/Sparc/MCTargetDesc/SparcInstPrinter.cpp,implicit_fallthrough_candidate,65,65,case SP::JMPLri:,88,case SP::V9FCMPS:
+runtime,C#,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,goto_case,129,129,goto case Error.ENOTDIR;,,
+runtime,C#,src/libraries/Common/src/Interop/Unix/Interop.IOErrors.cs,goto_default,165,165,goto default;,,
+tomcat,Java,java/org/apache/tomcat/websocket/server/WsFrameServer.java,implicit_fallthrough_candidate,159,159,case WAITING:,169,case SUSPENDING_WAIT:

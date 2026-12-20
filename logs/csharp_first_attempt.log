@@ -1,0 +1,80 @@
+$ dotnet build /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/csharp_goto/Probe.csproj --nologo --configfile /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/NuGet.Config -p:LangVersion=14.0 -p:ProbeSource=/Users/buse/Desktop/CS305-Project9/probes/csharp/goto_test.cs
+System.UnauthorizedAccessException: Access to the path '/Users/buse/.dotnet/11.0.100.toolpath.sentinel' is denied.
+ ---> System.IO.IOException: Operation not permitted
+   --- End of inner exception stack trace ---
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String path, OpenFlags flags, Int32 mode, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.Create(String path)
+   at Microsoft.Extensions.EnvironmentAbstractions.FileWrapper.CreateEmptyFile(String path)
+   at Microsoft.DotNet.Cli.Utils.FileAccessRetrier.RetryOnIOException(Action action)
+   at Microsoft.DotNet.Configurer.DotnetFirstTimeUseConfigurer.Configure()
+   at Microsoft.DotNet.Cli.FirstRunExperience.Setup(ParseResult parseResult)
+   at Microsoft.DotNet.Cli.Program.ProcessArgsAndExecute(String[] args)
+   at Microsoft.DotNet.Cli.Program.Main(String[] args)
+[exit 1]
+$ dotnet build /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/csharp_fallthrough/Probe.csproj --nologo --configfile /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/NuGet.Config -p:LangVersion=14.0 -p:ProbeSource=/Users/buse/Desktop/CS305-Project9/probes/csharp/fallthrough_test.cs
+System.UnauthorizedAccessException: Access to the path '/Users/buse/.dotnet/11.0.100.toolpath.sentinel' is denied.
+ ---> System.IO.IOException: Operation not permitted
+   --- End of inner exception stack trace ---
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String path, OpenFlags flags, Int32 mode, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.Create(String path)
+   at Microsoft.Extensions.EnvironmentAbstractions.FileWrapper.CreateEmptyFile(String path)
+   at Microsoft.DotNet.Cli.Utils.FileAccessRetrier.RetryOnIOException(Action action)
+   at Microsoft.DotNet.Configurer.DotnetFirstTimeUseConfigurer.Configure()
+   at Microsoft.DotNet.Cli.FirstRunExperience.Setup(ParseResult parseResult)
+   at Microsoft.DotNet.Cli.Program.ProcessArgsAndExecute(String[] args)
+   at Microsoft.DotNet.Cli.Program.Main(String[] args)
+[exit 1]
+$ dotnet build /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/csharp_explicit_fallthrough/Probe.csproj --nologo --configfile /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/NuGet.Config -p:LangVersion=14.0 -p:ProbeSource=/Users/buse/Desktop/CS305-Project9/probes/csharp/explicit_fallthrough_test.cs
+System.UnauthorizedAccessException: Access to the path '/Users/buse/.dotnet/11.0.100.toolpath.sentinel' is denied.
+ ---> System.IO.IOException: Operation not permitted
+   --- End of inner exception stack trace ---
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String path, OpenFlags flags, Int32 mode, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.Create(String path)
+   at Microsoft.Extensions.EnvironmentAbstractions.FileWrapper.CreateEmptyFile(String path)
+   at Microsoft.DotNet.Cli.Utils.FileAccessRetrier.RetryOnIOException(Action action)
+   at Microsoft.DotNet.Configurer.DotnetFirstTimeUseConfigurer.Configure()
+   at Microsoft.DotNet.Cli.FirstRunExperience.Setup(ParseResult parseResult)
+   at Microsoft.DotNet.Cli.Program.ProcessArgsAndExecute(String[] args)
+   at Microsoft.DotNet.Cli.Program.Main(String[] args)
+[exit 1]
+$ dotnet build /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/csharp_labelled_break/Probe.csproj --nologo --configfile /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/NuGet.Config -p:LangVersion=14.0 -p:ProbeSource=/Users/buse/Desktop/CS305-Project9/probes/csharp/labelled_break_test.cs
+System.UnauthorizedAccessException: Access to the path '/Users/buse/.dotnet/11.0.100.toolpath.sentinel' is denied.
+ ---> System.IO.IOException: Operation not permitted
+   --- End of inner exception stack trace ---
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String path, OpenFlags flags, Int32 mode, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.Create(String path)
+   at Microsoft.Extensions.EnvironmentAbstractions.FileWrapper.CreateEmptyFile(String path)
+   at Microsoft.DotNet.Cli.Utils.FileAccessRetrier.RetryOnIOException(Action action)
+   at Microsoft.DotNet.Configurer.DotnetFirstTimeUseConfigurer.Configure()
+   at Microsoft.DotNet.Cli.FirstRunExperience.Setup(ParseResult parseResult)
+   at Microsoft.DotNet.Cli.Program.ProcessArgsAndExecute(String[] args)
+   at Microsoft.DotNet.Cli.Program.Main(String[] args)
+[exit 1]
+$ dotnet build /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/csharp_labelled_continue/Probe.csproj --nologo --configfile /var/folders/29/5g3r454s0yv27tj0xc9r86dw0000gn/T/cs305-m3-l9p0v3xr/NuGet.Config -p:LangVersion=14.0 -p:ProbeSource=/Users/buse/Desktop/CS305-Project9/probes/csharp/labelled_continue_test.cs
+System.UnauthorizedAccessException: Access to the path '/Users/buse/.dotnet/11.0.100.toolpath.sentinel' is denied.
+ ---> System.IO.IOException: Operation not permitted
+   --- End of inner exception stack trace ---
+   at Interop.ThrowExceptionForIoErrno(ErrorInfo errorInfo, String path, Boolean isDirError)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String path, OpenFlags flags, Int32 mode, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, UnixFileMode openPermissions, Int64& fileLength, UnixFileMode& filePermissions, Boolean failForSymlink, Boolean& wasSymlink, Func`4 createOpenException)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.Create(String path)
+   at Microsoft.Extensions.EnvironmentAbstractions.FileWrapper.CreateEmptyFile(String path)
+   at Microsoft.DotNet.Cli.Utils.FileAccessRetrier.RetryOnIOException(Action action)
+   at Microsoft.DotNet.Configurer.DotnetFirstTimeUseConfigurer.Configure()
+   at Microsoft.DotNet.Cli.FirstRunExperience.Setup(ParseResult parseResult)
+   at Microsoft.DotNet.Cli.Program.ProcessArgsAndExecute(String[] args)
+   at Microsoft.DotNet.Cli.Program.Main(String[] args)
+[exit 1]

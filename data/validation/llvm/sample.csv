@@ -1,0 +1,61 @@
+﻿sample_id,repository,language,path,feature,line,end_line,source,target_line,target_source
+llvm-00000334,llvm,C++,llvm/lib/CodeGen/SelectionDAG/LegalizeTypes.cpp,goto,298,298,goto NodeDone;,,
+llvm-00001725,llvm,C++,llvm/lib/Target/RISCV/RISCVISelDAGToDAG.cpp,goto,3706,3706,goto RecCheck;,,
+llvm-00002419,llvm,C++,llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp,goto,2697,2697,goto decline_post_inc;,,
+llvm-00000452,llvm,C++,llvm/lib/Demangle/MicrosoftDemangle.cpp,goto,1384,1384,goto StringLiteralError;,,
+llvm-00000333,llvm,C++,llvm/lib/CodeGen/SelectionDAG/LegalizeTypes.cpp,goto,294,294,goto NodeDone;,,
+llvm-00002416,llvm,C++,llvm/lib/Transforms/Scalar/LoopStrengthReduce.cpp,goto,2677,2677,goto decline_post_inc;,,
+llvm-00000454,llvm,C++,llvm/lib/Demangle/MicrosoftDemangle.cpp,goto,1401,1401,goto StringLiteralError;,,
+llvm-00000885,llvm,C++,llvm/lib/Target/AArch64/MCTargetDesc/AArch64InstPrinter.cpp,goto,930,930,goto Search_IC;,,
+llvm-00001306,llvm,C++,llvm/lib/Target/Hexagon/HexagonLoopIdiomRecognition.cpp,goto,2116,2116,goto CleanupAndExit;,,
+llvm-00001308,llvm,C++,llvm/lib/Target/Hexagon/HexagonLoopIdiomRecognition.cpp,goto,2133,2133,goto CleanupAndExit;,,
+llvm-00001285,llvm,C++,llvm/lib/Target/Hexagon/HexagonConstPropagation.cpp,goto,2309,2309,goto Undetermined;,,
+llvm-00000598,llvm,C++,llvm/lib/MC/StringTableBuilder.cpp,goto,125,125,goto tailcall;,,
+llvm-00001560,llvm,C++,llvm/lib/Target/PowerPC/PPCCTRLoopsVerify.cpp,goto,153,153,goto check_block;,,
+llvm-00000694,llvm,C++,llvm/lib/Support/YAMLParser.cpp,goto,2530,2530,goto parse_property;,,
+llvm-00001487,llvm,C++,llvm/lib/Target/Mips/MipsFastISel.cpp,goto,510,510,goto unsupported_gep;,,
+llvm-00000176,llvm,C++,llvm/lib/CodeGen/BranchFolding.cpp,goto,1771,1771,goto ReoptimizeBlock;,,
+llvm-00001905,llvm,C++,llvm/lib/Target/WebAssembly/WebAssemblyFastISel.cpp,goto,303,303,goto unsupported_gep;,,
+llvm-00001283,llvm,C++,llvm/lib/Target/Hexagon/HexagonConstPropagation.cpp,goto,2295,2295,goto Undetermined;,,
+llvm-00002403,llvm,C++,llvm/lib/Transforms/ObjCARC/ObjCARCOpts.cpp,goto,2184,2184,goto clobbered;,,
+llvm-00001286,llvm,C++,llvm/lib/Target/Hexagon/HexagonConstPropagation.cpp,goto,2319,2319,goto Undetermined;,,
+llvm-00000263,llvm,C++,llvm/lib/CodeGen/MIRParser/MIParser.cpp,implicit_fallthrough_candidate,2981,2981,case MIToken::Identifier:,2990,case MIToken::dot:
+llvm-00002451,llvm,C++,llvm/lib/Transforms/Utils/ScalarEvolutionExpander.cpp,implicit_fallthrough_candidate,1991,1991,case scCouldNotCompute:,1993,case scUnknown:
+llvm-00001149,llvm,C++,llvm/lib/Target/ARM/AsmParser/ARMAsmParser.cpp,implicit_fallthrough_candidate,10489,10489,default:,10490,case ARM_AM::asr:
+llvm-00001196,llvm,C++,llvm/lib/Target/ARM/MCTargetDesc/ARMInstPrinter.cpp,implicit_fallthrough_candidate,956,956,default:,958,case 4:
+llvm-00000674,llvm,C++,llvm/lib/Support/JSON.cpp,implicit_fallthrough_candidate,467,467,case '{':,499,default:
+llvm-00000337,llvm,C++,llvm/lib/CodeGen/SelectionDAG/LegalizeTypesGeneric.cpp,implicit_fallthrough_candidate,86,86,case TargetLowering::TypeScalarizeScalableVector:,88,case TargetLowering::TypeWidenVector:
+llvm-00000207,llvm,C++,llvm/lib/CodeGen/GlobalISel/LegalizerHelper.cpp,implicit_fallthrough_candidate,434,434,case TargetOpcode::G_FMUL:,436,case TargetOpcode::G_FDIV:
+llvm-00001183,llvm,C++,llvm/lib/Target/ARM/MCTargetDesc/ARMELFObjectWriter.cpp,implicit_fallthrough_candidate,212,212,case FK_Data_2:,220,case FK_Data_4:
+llvm-00002256,llvm,C++,llvm/lib/Target/X86/X86InstrInfo.cpp,implicit_fallthrough_candidate,8553,8553,default:,8555,case X86::CMP64ri32:
+llvm-00001488,llvm,C++,llvm/lib/Target/Mips/MipsFastISel.cpp,implicit_fallthrough_candidate,861,861,default:,863,case Instruction::And:
+llvm-00000126,llvm,C++,llvm/lib/Bitcode/Reader/BitcodeAnalyzer.cpp,implicit_fallthrough_candidate,335,335,case bitc::METADATA_ATTACHMENT_ID:,341,case bitc::METADATA_BLOCK_ID:
+llvm-00001352,llvm,C++,llvm/lib/Target/LoongArch/LoongArchISelDAGToDAG.h,implicit_fallthrough_candidate,73,73,default:,75,case ISD::SETEQ:
+llvm-00000808,llvm,C++,llvm/lib/Target/AArch64/AArch64InstrInfo.cpp,implicit_fallthrough_candidate,1087,1087,case AArch64::SUBSXrx64:,1100,case AArch64::LDRBBroW:
+llvm-00001774,llvm,C++,llvm/lib/Target/RISCV/RISCVISelLowering.cpp,implicit_fallthrough_candidate,23429,23429,default:,23431,case AtomicRMWInst::Xchg:
+llvm-00000399,llvm,C++,llvm/lib/CodeGen/SelectionDAG/SelectionDAGBuilder.cpp,implicit_fallthrough_candidate,8343,8343,default:,8349,case Intrinsic::experimental_constrained_fmuladd:
+llvm-00000556,llvm,C++,llvm/lib/Linker/IRMover.cpp,implicit_fallthrough_candidate,1330,1330,case Module::Override:,1332,case Module::Error:
+llvm-00001014,llvm,C++,llvm/lib/Target/ARM/ARMAsmPrinter.cpp,implicit_fallthrough_candidate,1806,1806,default:,1808,case ARM::PICSTR:
+llvm-00002089,llvm,C++,llvm/lib/Target/X86/X86ISelDAGToDAG.cpp,implicit_fallthrough_candidate,4781,4781,default:,4782,case ISD::AND:
+llvm-00001237,llvm,C++,llvm/lib/Target/AVR/MCTargetDesc/AVRELFObjectWriter.cpp,implicit_fallthrough_candidate,67,67,default:,69,case AVR::S_None:
+llvm-00000725,llvm,C++,llvm/lib/Target/AArch64/AArch64ExpandPseudoInsts.cpp,implicit_fallthrough_candidate,1589,1589,case AArch64::STZGloop:,1593,case AArch64::STR_ZZZZXI:
+llvm-00002192,llvm,C++,llvm/lib/Target/X86/X86ISelLowering.cpp,cpp_fallthrough_attribute,54195,54195,[[fallthrough]];,,
+llvm-00000526,llvm,C++,llvm/lib/IR/DebugInfoMetadata.cpp,cpp_fallthrough_attribute,1981,1981,[[fallthrough]];,,
+llvm-00001959,llvm,C++,llvm/lib/Target/X86/MCTargetDesc/X86InstComments.cpp,cpp_fallthrough_attribute,488,488,[[fallthrough]];,,
+llvm-00000965,llvm,C++,llvm/lib/Target/AMDGPU/SIISelLowering.cpp,cpp_fallthrough_attribute,5769,5769,[[fallthrough]];,,
+llvm-00002122,llvm,C++,llvm/lib/Target/X86/X86ISelLowering.cpp,cpp_fallthrough_attribute,11160,11160,[[fallthrough]];,,
+llvm-00002311,llvm,C++,llvm/lib/TargetParser/TargetParser.cpp,cpp_fallthrough_attribute,647,647,[[fallthrough]];,,
+llvm-00002047,llvm,C++,llvm/lib/Target/X86/X86FastISel.cpp,cpp_fallthrough_attribute,192,192,[[fallthrough]];,,
+llvm-00000969,llvm,C++,llvm/lib/Target/AMDGPU/SIISelLowering.cpp,cpp_fallthrough_attribute,6604,6604,[[fallthrough]];,,
+llvm-00000945,llvm,C++,llvm/lib/Target/AMDGPU/GCNHazardRecognizer.cpp,cpp_fallthrough_attribute,2218,2218,[[fallthrough]];,,
+llvm-00002310,llvm,C++,llvm/lib/TargetParser/TargetParser.cpp,cpp_fallthrough_attribute,638,638,[[fallthrough]];,,
+llvm-00002208,llvm,C++,llvm/lib/Target/X86/X86ISelLowering.cpp,cpp_fallthrough_attribute,61644,61644,[[fallthrough]];,,
+llvm-00000870,llvm,C++,llvm/lib/Target/AArch64/GISel/AArch64InstructionSelector.cpp,cpp_fallthrough_attribute,2795,2795,[[fallthrough]];,,
+llvm-00000003,llvm,C++,llvm/include/llvm/Analysis/TargetTransformInfoImpl.h,cpp_fallthrough_attribute,634,634,[[fallthrough]];,,
+llvm-00001574,llvm,C++,llvm/lib/Target/PowerPC/PPCISelDAGToDAG.cpp,cpp_fallthrough_attribute,3363,3363,[[fallthrough]];,,
+llvm-00001576,llvm,C++,llvm/lib/Target/PowerPC/PPCISelDAGToDAG.cpp,cpp_fallthrough_attribute,3449,3449,[[fallthrough]];,,
+llvm-00001275,llvm,C++,llvm/lib/Target/Hexagon/AsmParser/HexagonAsmParser.cpp,cpp_fallthrough_attribute,593,593,[[fallthrough]];,,
+llvm-00001925,llvm,C++,llvm/lib/Target/X86/Disassembler/X86Disassembler.cpp,cpp_fallthrough_attribute,913,913,[[fallthrough]];,,
+llvm-00002132,llvm,C++,llvm/lib/Target/X86/X86ISelLowering.cpp,cpp_fallthrough_attribute,23812,23812,[[fallthrough]];,,
+llvm-00000063,llvm,C++,llvm/lib/Analysis/InstructionSimplify.cpp,cpp_fallthrough_attribute,6635,6635,[[fallthrough]];,,
+llvm-00000296,llvm,C++,llvm/lib/CodeGen/SelectionDAG/LegalizeDAG.cpp,cpp_fallthrough_attribute,3462,3462,[[fallthrough]];,,
