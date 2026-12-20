@@ -23,7 +23,7 @@ The corpus measurements, detection validation, quantitative analysis, and purpos
 - Independent human review of the six-file spot check remains pending. Ömer should use the source-only materials and record findings before seeing the draft or detector hits. The preliminary diagnostic reported two matches, two false positives and zero observed misses in the six files. It supplies no corpus-wide recall estimate. [Spot-check procedure](data/spotcheck/README.md)
 - The three snapshots cover selected source trees in different domains. Equal classification quotas give each repository ten examples. The detector uses source-level heuristics, and LLVM's implicit fall-through sample yielded 0/20 confirmed. DEBUG-only source is eligible under the group decision and does not establish runtime execution. Frequency and purpose categories do not measure readability, writability, reliability, or whether a transfer benefits the code.
 
-To regenerate the derived tables and charts from the project root, use Python 3.9 or later in an environment with Matplotlib installed.
+To regenerate the derived tables and charts from the project root, use Python 3.9 or later in an environment with Matplotlib installed. The archived charts were created with Matplotlib 3.9.4; other versions can change PNG rendering and metadata while preserving the numerical results.
 
 ```sh
 python3 analysis/results/analyze_results.py
@@ -36,7 +36,7 @@ The following sections describe the original experiment workflow. To reproduce i
 
 ## 1. Install and clone
 
-The corpus workflow needs Git, Python 3.9+, Perl, and **cloc 2.12**, with no Python packages to install. GitHub CLI is used below for private-repository access. Obtain access to the private repository from Buse first.
+The corpus workflow needs Git, Python 3.9+, Perl, and **cloc 2.12**, with no Python packages to install. The clone command below targets this final repository. If access is restricted, request access from Buse and sign in with GitHub CLI.
 
 ```sh
 # macOS with Homebrew
@@ -58,8 +58,8 @@ git --version
 python3 --version
 cloc --version                  # must print 2.12
 gh auth login --hostname github.com --git-protocol https
-gh repo clone buseyallciner/CS305-Project9
-cd CS305-Project9
+gh repo clone buseyallciner/CS305-Project9-Final
+cd CS305-Project9-Final
 python3 -B -m unittest discover -s analysis -p 'test_*.py' -v
 ```
 
