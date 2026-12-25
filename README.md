@@ -1,6 +1,6 @@
 # CS305 Project 9 — Is goto still considered harmful?
 
-**Work in progress.** Corpus runs, validation exports, quantitative analysis, and all 30 final purpose classifications are complete. Independent spot-check review and the report remain pending.
+**Work in progress.** Corpus runs, validation exports, quantitative analysis, and all 30 final purpose classifications are complete. The team reported that the [independent spot check](data/spotcheck/README.md) matched the preliminary totals. The original reviewer worksheets and the report are not included in this revision.
 
 The project examines `goto`, switch fall-through, and labelled control flow. The repository experiment is scoped to LLVM (C++), .NET Runtime (C#), and Apache Tomcat (Java).
 
