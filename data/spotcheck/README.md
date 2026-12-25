@@ -1,5 +1,18 @@
-# False-negative spot check — preliminary diagnostic
+# False-negative spot check
 
-Six complete source files (850 physical lines) were inspected during preliminary review and compared to the archived original M5 detector results. The four detector rows agree with the coordinator export. Two explicit C# jumps match; two implicit candidates are false positives. No in-scope missed occurrence was observed. This is not a corpus-wide recall estimate or an independent human review. The positive Tomcat file was previously in M6; do not pool this diagnostic with M6 precision. Selection seed 9305; one zero-hit and one positive-hit file per repository.
+The selection used seed 9305 and covered six files (850 physical lines), one with detections and one without detections from each repository.
 
-Independent review remains pending. Give the original source-only ZIP and M5 definitions to a reviewer who has not seen the draft or detector hits. Preserve their decisions separately and reconcile before marking final. No source or raw detector files were modified.
+## Reported outcome
+
+On 22 December 2026, Eren Kaman confirmed that Omer Faruk Akmercan completed an independent review. The [reported totals](summary-final.csv) match the preliminary diagnostic.
+
+| Review | True positives | False positives | Observed misses |
+|---|---:|---:|---:|
+| Preliminary diagnostic | 2 | 2 | 0 |
+| Independent review reported by Eren | 2 | 2 | 0 |
+
+## Evidence and limits
+
+The preliminary diagnostic identified two explicit C# jumps and rejected two inferred fall-through candidates. The original reviewer worksheets have not been supplied, so only the totals can be compared. Keep the draft records and detector output unchanged. Archive the reviewer's original file statuses and occurrences separately when available, then compare the individual decisions.
+
+The positive Tomcat file also appears in M6. Keep this diagnostic separate from the precision tables. Six files cannot establish corpus-wide recall.

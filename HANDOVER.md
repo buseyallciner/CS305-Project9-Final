@@ -6,12 +6,12 @@ This repository imports the tracked files from [CS305-Project9 main at `5711830`
 
 ## M17 analysis handover for Ömer
 
-The corpus measurements, detection validation, quantitative analysis, and purpose classification are complete for the three pinned snapshots. The independent spot check remains pending.
+The corpus measurements, detection validation, quantitative analysis, and purpose classification are complete for the three pinned snapshots. The team confirmed that the independent spot check matched the preliminary totals. The original reviewer worksheets have not been archived.
 
 | File | Use in report preparation |
 |---|---|
 | [M15 interpretation notes](analysis/interpretation/M15-interpretation-notes.txt) | Repository findings, feature differences, purpose categories, and references to the original Dijkstra and Knuth readings |
-| [M16 limitations and evidence guide](analysis/interpretation/M16-limitations-and-handover.txt) | Scope, sampling, detector limitations, DEBUG eligibility, and the independent review still required |
+| [M16 limitations and evidence guide](analysis/interpretation/M16-limitations-and-handover.txt) | Scope, sampling, detector limitations, DEBUG eligibility, and spot-check evidence |
 | [Repository comparison](analysis/results/repository_comparison.csv) and [feature frequencies](analysis/results/feature_frequencies.csv) | Pinned commits, code LOC, raw counts, and detections per 1,000 code LOC |
 | [Detection precision](analysis/results/detection_precision.csv) and [validation record comparison](analysis/results/validation_record_comparison.csv) | Published reviewer decisions, per-feature denominators, and provenance of the earlier handoff draft |
 | [Final classification](classification-final/classification-final.csv), [category percentages](analysis/results/classification_percentages.csv), and [original reviewer agreement](classification-final/original-reviewer-agreement.csv) | The 30 approved classifications, category results, and original 21/30 agreement |
@@ -20,7 +20,7 @@ The corpus measurements, detection validation, quantitative analysis, and purpos
 
 - Experimental and validation baseline is commit `74db00a7d8bd2611cb59a2731e84ade48983eaba`. It records Eren Kaman's review and approval of the prior validation draft. All 143 sampled detections have decisions, with 118 confirmed and 25 rejected. The original experiment and reviewer records remain in [data/](data/).
 - All 30 purpose classifications are complete. The 21 agreed records retain their original resolutions. Buse approved the nine proposals and is recorded as their adjudicator. The [proposal](CS305-proposed-adjudication-for-Buse.csv) documents the reasoning supplied for review.
-- Independent human review of the six-file spot check remains pending. Ömer should use the source-only materials and record findings before seeing the draft or detector hits. The preliminary diagnostic reported two matches, two false positives and zero observed misses in the six files. It supplies no corpus-wide recall estimate. [Spot-check procedure](data/spotcheck/README.md)
+- On 22 December 2026, Eren Kaman reported that Omer Faruk Akmercan independently found two true positives, two false positives and no observed misses across six files (850 physical lines). These totals agree with the preliminary diagnostic. File-level agreement remains unverified. See the [reported totals](data/spotcheck/summary-final.csv) and [scope](data/spotcheck/README.md).
 - The three snapshots cover selected source trees in different domains. Equal classification quotas give each repository ten examples. The detector uses source-level heuristics, and LLVM's implicit fall-through sample yielded 0/20 confirmed. DEBUG-only source is eligible under the group decision and does not establish runtime execution. Frequency and purpose categories do not measure readability, writability, reliability, or whether a transfer benefits the code.
 
 To regenerate the derived tables and charts from the project root, use Python 3.9 or later in an environment with Matplotlib installed. The archived charts were created with Matplotlib 3.9.4; other versions can change PNG rendering and metadata while preserving the numerical results.
